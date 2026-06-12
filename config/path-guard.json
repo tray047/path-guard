@@ -1,0 +1,6 @@
+{
+  "dedupe": true,
+  "warn_missing": true,
+  "quiet": false,
+  "strict": false
+}
