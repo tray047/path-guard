@@ -1,0 +1,6 @@
+# PATH Guard startup snippet.
+# Replace the path below with the checkout location.
+path_guard="$HOME/tools/path-guard/path-guard.sh"
+if [ -x "$path_guard" ]; then
+  eval "$("$path_guard" --fix --quiet)"
+fi
